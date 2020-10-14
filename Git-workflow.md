@@ -1,5 +1,5 @@
 Git workflow
-1. Create branch: git checkout -b ‘some-branch-name’
+1. Create branch: git checkout -b some-branch-name
 2. Do work
 3. Add new files: git add .
 4. Commit: git commit -m ‘feat: added some component’
